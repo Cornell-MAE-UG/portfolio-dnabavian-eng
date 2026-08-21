@@ -12,11 +12,11 @@ title                    : Dina Nabavian
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : Dina Nabavian
-description              : Dina Nabavian - Projects and CV 
-baseurl                  : "/fa25-portfolio-dnabavian-eng/"
+description              : Dina Nabavian - Projects and CV
+baseurl                  : "/portfolio-dnabavian-eng/"
 # Theme and Style
 theme: jekyll-theme-minimal
-color_scheme: light # light/default, dark, or aqua
+color_scheme: aqua # light/default, dark, or aqua
 
 sass:
   style: compressed
@@ -30,6 +30,12 @@ collections:
   projects:
     output: true
     permalink: /:collection/:path/
+  MLS:
+    output: true
+    permalink: /:collection/:path/
+  coursework:
+    output: true
+    permalink: /:collection/:path/
 
 # Markdown
 markdown: kramdown
@@ -41,4 +47,3 @@ plugins:
   - jekyll-feed
   - jekyll-include-cache
   - jekyll-seo-tag
-
