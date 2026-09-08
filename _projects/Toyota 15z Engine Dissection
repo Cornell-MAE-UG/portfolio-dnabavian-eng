@@ -1,0 +1,20 @@
+---
+layout: projects
+title: Toyota 15z Forklift Engine
+description: I worked on both dissecting and reassembling a Toyota 15z Forklift engine with Professor Kirby and two other students. 
+image: /assets/images/forklift/IMG_0167.jpeg
+---
+I reached out to Professor Brian Kirby, my fluid mechanics professor to work on reverse engineering the Toyota 15z Forklift Engine. The core objective of this project was to further understand concepts taught in courses like thermodynamics, fluid dynamics, engineering design, system dynamics, and mechanics of materials through reverse engineering. I got to understand how each part of the engine is designed with engineering decision making. Through this dissection we discovered that the 3rd cylinder was damaged causing the engine to not work properly anymore. 
+
+*Insert timelapse video as unlisted youtube link*
+
+**Engine Specifications: **  15z six cylinder inline diesel engine
+
+**Tools:** socket and wrench set, piston ring compressor, oil, rubber mallet, engine hoist, impact driver 
+
+**Analysis: **
+
+<img 
+  src="{{ '/assets/images/forklift/IMG_0161.jpeg' | relative_url }}" 
+  alt="Competition Day" 
+  width="200">
