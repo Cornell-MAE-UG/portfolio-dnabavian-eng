@@ -3,7 +3,7 @@ layout: coursework
 title: Massage Gun
 description: MAE 3260, Dissection and System Analysis
 image: /assets/images/massagegun.jpg
-pdf: assets\pdfs\MAE3260_FinalGroupWork_report.docx (2).pdf
+pdf: assets/pdfs/MAE3260_FinalGroupWork_report.docx (2).pdf
 technologies: MATLAB
 ---
 <h2>Massage Gun Dissection and Analysis</h2>
