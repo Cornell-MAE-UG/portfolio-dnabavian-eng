@@ -14,7 +14,7 @@ and Arduino programming.
 <iframe
   width="600"
   height="340"
-  src="{{ '/assets/Mechatronics Final Report.pdf' | relative_url }}"
+  src="{{ '/assets/pdfs/Mechatronics Final Report.pdf' | relative_url }}"
   frameborder="0">
 </iframe>
 

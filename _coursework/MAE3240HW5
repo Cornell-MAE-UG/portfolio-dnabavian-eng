@@ -7,7 +7,7 @@ description: MAE 3240, Reflection of Problem 1 on Problem Set 2
 <iframe
   width="600"
   height="340"
-  src="{{ '/assets/Problem_set_2.pdf' | relative_url }}"
+  src="{{ '/assets/pdfs/Problem_set_2.pdf' | relative_url }}"
   frameborder="0">
 </iframe>
 

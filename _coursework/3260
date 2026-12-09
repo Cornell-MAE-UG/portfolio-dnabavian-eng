@@ -1,6 +1,18 @@
 ---
 layout: coursework
 title: Massage Gun
-description: MAE 3260,  Dissection and System Analysis
+description: MAE 3260, Dissection and System Analysis
 image: /assets/images/massagegun.jpg
+pdf: assets\pdfs\MAE3260_FinalGroupWork_report.docx (2).pdf
+technologies: MATLAB
 ---
+<h2>Massage Gun Dissection and Analysis</h2>
+In this project I collaborated with a team of my fellow engineering peers to dissect a massage gun. Through this we learned how to think with a system dynamics mindset by hypothesizing potential mechancical systems in the massage gun before dissecting it. We infered the motor would take rotational motion and convert it to the linear motion the massage gun creates using either a scotch and yoke or cam following mechanism. We also infered that the vibration would be caused by a weight disturbance, since this system wanted to create vibrations. Overall this was a good project learn how to mathematically analyze the massage gun system using concepts I learned in System Dynamics class. 
+
+
+<iframe src="{{ page.pdf | relative_url }}" width="100%" height="800" style="border: 1px solid #ddd; border-radius: 8px;"></iframe>
+
+<p style="margin-top: 0.75rem;">
+  <a href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">Open the report in a new tab ↗</a>
+</p>
+
