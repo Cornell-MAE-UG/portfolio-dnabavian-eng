@@ -2,6 +2,19 @@
 layout: coursework
 title: Torque Wrench
 description: MAE 3270, Design and Analysis of Torque Wrench
-image: /assets/images/
+image: assets/images/Torque Wrench.png
+pdf: assets/pdfs/MAE 3270 Last HW.pdf
+technologies: MATLAB, FEM Analysis, ANSYS
 ---
-For cla
+
+<h2>Overview</h2>
+
+<p>For this project, I designed a non-ratcheting, 3/8 in drive torque wrench rated for 600 in-lbf. The handle works as a cantilever spring: as the user pulls, it bends relative to an indicator bar, so the goal was to get as much deflection as possible (at least 1 in) while keeping safety factors of at least 2 against yielding and crack growth and at least 1.5 against fatigue. The baseline M42 steel bar fell short, deflecting only 0.42 in with a crack-growth safety factor of 1.06. I wrote a MATLAB script to run the beam hand calculations quickly for any material and size, and used it to pick a 17-4PH precipitation-hardened stainless steel handle (20 × 0.40 × 0.45 in). The hand calculations gave 1.09 in of deflection and safety factors of 3.30 (strength), 2.61 (crack growth) and 1.57 (fatigue). I then modeled the wrench in CAD and checked it with finite element analysis in ANSYS. The model predicted 1.03 in of deflection, and the stress along the handle matched the hand calculations. I also found that the stress peak at the corner where the drive meets the handle kept rising as I refined the mesh, which showed it was a stress singularity rather than a real stress. The final design weighs 1.01 lb and costs about $3 in material, so it's lighter and about half the cost of the baseline. It also resists corrosion without any coating and is fully recyclable.</p>
+
+<h2>Report</h2>
+
+<iframe src="{{ page.pdf | relative_url }}" width="100%" height="800" style="border: 1px solid #ddd; border-radius: 8px;"></iframe>
+
+<p style="margin-top: 0.75rem;">
+  <a href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">Open the report in a new tab ↗</a>
+</p>
